@@ -1,6 +1,7 @@
 const { GoogleGenAI } = require("@google/genai");
 
 const ai = new GoogleGenAI({});
+// okay
 
 async function aireponces(prompts) {
   const response = await ai.models.generateContent({
